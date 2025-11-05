@@ -1,0 +1,5 @@
+    "El equipo ganó el campeonato después de anotar tres goles en la final. Los aficionados celebraron en el estadio.",
+    "Lionel Messi marcó un gol histórico que aseguró la victoria de Argentina en la Copa América.",
+    "El Real Madrid fichó a un nuevo delantero para reforzar su ataque en la próxima temporada de la liga.",
+
+   

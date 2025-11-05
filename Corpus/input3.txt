@@ -1,0 +1,3 @@
+    "El presidente anunció una reforma económica para impulsar el crecimiento del país.",
+    "Los ciudadanos salieron a las calles para protestar contra la nueva ley de seguridad.",
+    "El congreso aprobó el presupuesto nacional con un aumento en el gasto en salud y educación."
